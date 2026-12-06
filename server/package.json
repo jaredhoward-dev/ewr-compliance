@@ -16,16 +16,16 @@
 	},
 	"dependencies": {
 		"@absence0760/auth-kit": "github:jaredhoward-dev/auth-kit#v0.4.0",
-		"@aws-sdk/client-dynamodb": "3.1175.0",
-		"@aws-sdk/client-s3": "3.1175.0",
-		"@aws-sdk/client-secrets-manager": "3.1175.0",
-		"@aws-sdk/client-sesv2": "3.1175.0",
-		"@aws-sdk/lib-dynamodb": "3.1175.0"
+		"@aws-sdk/client-dynamodb": "3.1179.0",
+		"@aws-sdk/client-s3": "3.1179.0",
+		"@aws-sdk/client-secrets-manager": "3.1179.0",
+		"@aws-sdk/client-sesv2": "3.1179.0",
+		"@aws-sdk/lib-dynamodb": "3.1179.0"
 	},
 	"devDependencies": {
-		"@types/node": "24.19.2",
+		"@types/node": "24.19.4",
 		"esbuild": "0.28.2",
 		"typescript": "6.0.3",
-		"vitest": "5.1.1"
+		"vitest": "5.1.2"
 	}
 }
